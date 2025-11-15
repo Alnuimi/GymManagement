@@ -1,0 +1,17 @@
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Infrastructure.deps.json
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Infrastructure.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Infrastructure.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Application.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Domain.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Application.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\bin\Debug\net9.0\GymManagement.Domain.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.csproj.AssemblyReference.cache
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.AssemblyInfoInputs.cache
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.AssemblyInfo.cs
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.csproj.CoreCompileInputs.cache
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManag.01D5B840.Up2Date
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\refint\GymManagement.Infrastructure.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\GymManagement.Infrastructure.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Infrastructure\obj\Debug\net9.0\ref\GymManagement.Infrastructure.dll

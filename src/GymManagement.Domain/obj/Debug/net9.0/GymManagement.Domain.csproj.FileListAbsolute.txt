@@ -1,0 +1,11 @@
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\bin\Debug\net9.0\GymManagement.Domain.deps.json
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\bin\Debug\net9.0\GymManagement.Domain.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\bin\Debug\net9.0\GymManagement.Domain.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.AssemblyInfoInputs.cache
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.AssemblyInfo.cs
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.csproj.CoreCompileInputs.cache
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\refint\GymManagement.Domain.dll
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\GymManagement.Domain.pdb
+G:\programms\RiderProjects\GymManagement\src\GymManagement.Domain\obj\Debug\net9.0\ref\GymManagement.Domain.dll
